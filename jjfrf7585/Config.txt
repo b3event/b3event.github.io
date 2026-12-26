@@ -1,6 +1,6 @@
 Landing-Page-with-Links
 Highlight Color
-d8dfcf
+f7d9c4
 Text + table color
 2e3820
 Title of Landing Page
