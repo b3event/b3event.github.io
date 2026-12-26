@@ -4,9 +4,9 @@ f7d9c4
 Text + table color
 2e3820
 Title of Landing Page
-Welcome to Anjali & Shad's Wedding Weekend
+Welcome to Wedding Weekend
 Title of Seating Page
-Welcome to Anjali & Shad's Reception
+Welcome to Reception
 How many lines to leave empty under the landing header
 10
 Planner SMS
